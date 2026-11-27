@@ -3,7 +3,7 @@ $host    = 'localhost';
 $porta   = '5432';
 $banco   = 'projeto_tarefas';
 $usuario = 'postgres';
-$senha   = 'postgres'; // ou 'postgre'
+$senha   = 'postgre'; // ou 'postgre'
  
 $dsn = "pgsql:host=$host;port=$porta;dbname=$banco";
  
